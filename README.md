@@ -118,3 +118,13 @@ Each app entry requires the following properties:
 If you encounter any issues or have questions:
 - Since this project is archived, issues may no longer receive a response. Existing issues remain available for reference.
 - Existing issues may contain solutions to common problems.
+
+
+## 🚀 Self-host
+You can deploy this project on your own infrastructure.
+Commercial self-host is allowed under license terms.
+## 💬 Discussion
+Deployment questions → Discussions; Bugs → Issues
+## 📄 License
+![License-Apache2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)
+[Apache-2.0](https://apache.org/licenses/LICENSE-2.0)
